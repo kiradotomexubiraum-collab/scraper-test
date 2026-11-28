@@ -21,6 +21,16 @@
   },
   {
     "store": "Irani",
+    "name": "Uva Thompson Ks Big 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 9%",
+    "price": 10.99
+  },
+  {
+    "store": "Irani",
     "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
     "price": 79.9
   },
@@ -211,6 +221,16 @@
   },
   {
     "store": "Irani",
+    "name": "Bebida à Base De Soja Ades frutados 1l Abacaxi",
+    "price": 5.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 14%",
+    "price": 6.99
+  },
+  {
+    "store": "Irani",
     "name": "Refrigerante Fanta 350ml Guaraná",
     "price": 2.26
   },
@@ -241,6 +261,16 @@
   },
   {
     "store": "Irani",
+    "name": "Bebida à Base De Soja Ades 1l Uva",
+    "price": 5.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 14%",
+    "price": 6.99
+  },
+  {
+    "store": "Irani",
     "name": "Suco Kapo 200ml Laranja",
     "price": 1.99
   },
@@ -268,36 +298,6 @@
     "store": "Irani",
     "name": "- 11%",
     "price": 4.49
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Fanta 200ml Pet Guaraná",
-    "price": 1.49
-  },
-  {
-    "store": "Irani",
-    "name": "- 12%",
-    "price": 1.69
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Fanta 2l Laranja",
-    "price": 7.49
-  },
-  {
-    "store": "Irani",
-    "name": "- 21%",
-    "price": 9.49
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Sprite 350ml Sem Açúcar",
-    "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 25%",
-    "price": 3.99
   },
   {
     "store": "Festval",
