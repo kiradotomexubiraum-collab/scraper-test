@@ -21,16 +21,6 @@
   },
   {
     "store": "Irani",
-    "name": "Uva Thompson Ks Big 500g",
-    "price": 9.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 9%",
-    "price": 10.99
-  },
-  {
-    "store": "Irani",
     "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
     "price": 79.9
   },
@@ -91,16 +81,6 @@
   },
   {
     "store": "Irani",
-    "name": "Cerveja Estrella Galicia Lata 350ml Unidade",
-    "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 25%",
-    "price": 3.99
-  },
-  {
-    "store": "Irani",
     "name": "Chia Sabores Do Campo 120g",
     "price": 7.99
   },
@@ -131,16 +111,6 @@
   },
   {
     "store": "Irani",
-    "name": "Sobrecoxa Frango Lar IQF 700g",
-    "price": 10.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 8%",
-    "price": 11.99
-  },
-  {
-    "store": "Irani",
     "name": "Frango a Passarinho Lar IQF 700g",
     "price": 8.98
   },
@@ -148,36 +118,6 @@
     "store": "Irani",
     "name": "- 10%",
     "price": 9.98
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Schweppes 350ml Água Tônica Zero",
-    "price": 2.39
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Schweppes 350ml Água Tônica",
-    "price": 2.39
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "Papel Higiênico Mili 20m C/12 Tripla Soft Air",
-    "price": 17.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 22%",
-    "price": 22.99
   },
   {
     "store": "Irani",
@@ -211,16 +151,6 @@
   },
   {
     "store": "Irani",
-    "name": "Refrigerante Fanta Guaraná 2L Guaraná",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 22%",
-    "price": 8.99
-  },
-  {
-    "store": "Irani",
     "name": "Bebida à Base De Soja Ades frutados 1l Abacaxi",
     "price": 5.99
   },
@@ -228,16 +158,6 @@
     "store": "Irani",
     "name": "- 14%",
     "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Fanta 350ml Guaraná",
-    "price": 2.26
-  },
-  {
-    "store": "Irani",
-    "name": "- 31%",
-    "price": 3.26
   },
   {
     "store": "Irani",
@@ -271,63 +191,248 @@
   },
   {
     "store": "Irani",
-    "name": "Suco Kapo 200ml Laranja",
-    "price": 1.99
+    "name": "Tekitos Seara 300g Tradicional",
+    "price": 11.98
   },
   {
     "store": "Irani",
     "name": "- 20%",
-    "price": 2.49
+    "price": 14.98
   },
   {
     "store": "Irani",
-    "name": "Refrigerante Coca-Cola Sem Açúcar 350ml",
-    "price": 3.29
+    "name": "Condicionador Bio Extratus 250ml Tutano",
+    "price": 29.9
   },
   {
     "store": "Irani",
-    "name": "- 18%",
-    "price": 3.99
+    "name": "- 32%",
+    "price": 43.9
   },
   {
     "store": "Irani",
-    "name": "Biscoito Rosca Parati 250g Chocolate",
-    "price": 3.99
+    "name": "Schweppes 250ml Vidro Vodka Cítrus",
+    "price": 4.99
   },
   {
     "store": "Irani",
-    "name": "- 11%",
-    "price": 4.49
+    "name": "- 24%",
+    "price": 6.59
+  },
+  {
+    "store": "Irani",
+    "name": "Tintura Bio Extratus s/Amônia 135g Louro Escuro 60",
+    "price": 26.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 29%",
+    "price": 37.9
+  },
+  {
+    "store": "Irani",
+    "name": "Sh Bio Extratus 250ml+Mais Protecao",
+    "price": 38.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 20%",
+    "price": 48.9
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Bio Extratus 200g Corporal+Pitaya",
+    "price": 24.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 29%",
+    "price": 34.9
+  },
+  {
+    "store": "Irani",
+    "name": "Sh Bio Extratus 250ml+Blond",
+    "price": 36.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 29%",
+    "price": 51.9
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Corporal Bio Extratus 200g Corporal Camelina",
+    "price": 24.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 29%",
+    "price": 34.9
+  },
+  {
+    "store": "Irani",
+    "name": "Condicionador Bio Extratus 250ml Blond",
+    "price": 36.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 29%",
+    "price": 51.9
+  },
+  {
+    "store": "Irani",
+    "name": "Creme Silicone Bio Extratus 250ml Tutano",
+    "price": 44.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 20%",
+    "price": 55.9
+  },
+  {
+    "store": "Irani",
+    "name": "Be Use Bio Extratus 210ml Spray Reconstrutor",
+    "price": 58.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 25%",
+    "price": 78.9
   },
   {
     "store": "Festval",
-    "name": "Café Itamaraty Tradicional 500g",
+    "name": "Arroz Branco Itasa 5Kg",
+    "price": 17.99
+  },
+  {
+    "store": "Festval",
+    "name": "Mamão Formosa Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Feijão Preto Itasa 1Kg",
+    "price": 5.85
+  },
+  {
+    "store": "Festval",
+    "name": "Lava Roupas Líquido Uau 3L",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Óleo de Soja Suavit Pet 900ml",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Leite Lider Tipos TP 1L",
+    "price": 3.99
+  },
+  {
+    "store": "Festval",
+    "name": "Linguiça Calabresa Frimesa kg",
+    "price": 13.9
+  },
+  {
+    "store": "Festval",
+    "name": "Azeite De Oliva Espanhol Mamma Bia Anfora 0,3% Ac. 500ml",
+    "price": 27.9
+  },
+  {
+    "store": "Festval",
+    "name": "Extrato de Tomate Elefante Pote 300g",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Detergente Girando Sol Fragrâncias 500ml",
+    "price": 1.98
+  },
+  {
+    "store": "Festval",
+    "name": "Queijo Mussarela Lactobom 150g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Farinha de Trigo Sol 5kg",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Açúcar Alto Alegre Cristal Pacote 5kg",
+    "price": 15.99
+  },
+  {
+    "store": "Festval",
+    "name": "Leite Batavo Pense Zero 1L",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Achocolatado Nescau Lata 350g",
+    "price": 9.9
+  },
+  {
+    "store": "Festval",
+    "name": "Suco de Laranja Festval 900ml",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Filé de Coxa e Sobrecoxa IQF Copacol 800g",
+    "price": 11.99
+  },
+  {
+    "store": "Festval",
+    "name": "Queijo Mussarela Polenghi Fatiado ou Pedaço Kg",
+    "price": 37.9
+  },
+  {
+    "store": "Festval",
+    "name": "Nata Santa Clara 300g",
+    "price": 10.99
+  },
+  {
+    "store": "Festval",
+    "name": "Café Caboclo Tipos a Vácuo 500g",
     "price": 19.9
   },
   {
     "store": "Festval",
-    "name": "Requeijão Poços de Caldas Tradicional 200g",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Açúcar Alto Alegre 2Kg",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Lava Roupas Girando Sol Líquido Fragrâncias 2l",
-    "price": 19.98
-  },
-  {
-    "store": "Festval",
-    "name": "Filé Agulha Bovino Padrão Beef KG",
-    "price": 39.9
-  },
-  {
-    "store": "Festval",
-    "name": "Arroz Sabor Sul Branco Especial 2 Kg",
+    "name": "Pepino Geriba Em Conserva 300g",
     "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Requeijão Tradicional Vigor 200g",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Amaciante Concentrado Soft Plus Fragrâncias 1L",
+    "price": 9.9
+  },
+  {
+    "store": "Festval",
+    "name": "Mortadela Seara Gourmet Fatiada 180g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Macarrão de Sêmola Galo, Pena, Parafuso ou Espaguete 500g",
+    "price": 4.49
+  },
+  {
+    "store": "Festval",
+    "name": "Farinha de Trigo Esp. Anaconda 5kg",
+    "price": 18.99
+  },
+  {
+    "store": "Festval",
+    "name": "Arroz Parboilizado Prato Fino 5kg",
+    "price": 29.98
   },
   {
     "store": "Festval",
@@ -336,102 +441,27 @@
   },
   {
     "store": "Festval",
-    "name": "Iogurte Nestlé Zero 1,15kg",
-    "price": 16.98
+    "name": "Iogurte Batavo Pense Zero 1,15Kg",
+    "price": 16.99
   },
   {
     "store": "Festval",
-    "name": "Macarrão Renata Com Ovos Espaguete 500g",
-    "price": 3.99
+    "name": "Ovos de codorna Geriba 300g",
+    "price": 19.98
   },
   {
     "store": "Festval",
-    "name": "Queijo Mussarela Festval 150g",
-    "price": 7.9
+    "name": "Lombo Coopavel Temperado Congelado KG",
+    "price": 26.9
   },
   {
     "store": "Festval",
-    "name": "Iogurte Elege Patrulha Canina Morango / Vitamina Bandeja 510g",
-    "price": 6.99
+    "name": "Panceta Coopavel Temperada Congelada KG",
+    "price": 26.9
   },
   {
     "store": "Festval",
-    "name": "Asti Italiana Costa Bricco 750ml",
-    "price": 49.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Francês Dufouleur Chablis 750ml",
-    "price": 149.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Tommasi Amarone DOCG 750ml",
-    "price": 299.0
-  },
-  {
-    "store": "Festval",
-    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ml",
-    "price": 39.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Francês Dufouleur Tipos 750ml",
-    "price": 39.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
-    "price": 59.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Poggio Rubino D.O.C.G Tipos 750ml",
-    "price": 239.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Marchesi Di Barolo Tradizione 750ml",
-    "price": 399.0
-  },
-  {
-    "store": "Festval",
-    "name": "Linguiça Toscana Frimesa Kg",
-    "price": 12.09
-  },
-  {
-    "store": "Festval",
-    "name": "Passata italiana Mamma Bia 690g",
-    "price": 8.9
-  },
-  {
-    "store": "Festval",
-    "name": "Carpaccio Cavgut Fatiado Congelado 220g",
-    "price": 29.9
-  },
-  {
-    "store": "Festval",
-    "name": "Cerveja Heineken Lata 269ml - Leve 8 Pague 6 Monte seu Kit",
-    "price": 29.94
-  },
-  {
-    "store": "Festval",
-    "name": "Pizza Oliva Forneria Sabores Unidade",
-    "price": 24.9
-  },
-  {
-    "store": "Festval",
-    "name": "Café Gourmet L'or (Último / Delicado/ Equilíbrio / Intenso) 250g",
-    "price": 19.9
-  },
-  {
-    "store": "Festval",
-    "name": "Lasanha Giovanni Rana Sabores Resfriada 350g",
-    "price": 19.9
-  },
-  {
-    "store": "Festval",
-    "name": "Alcatra Bovina Reserva Pedaço Resfriada KG",
-    "price": 59.9
+    "name": "Sobrepaleta Coopavel Temperada Congelada KG",
+    "price": 26.9
   }
 ]
