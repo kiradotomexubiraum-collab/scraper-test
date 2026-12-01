@@ -11,16 +11,6 @@
   },
   {
     "store": "Irani",
-    "name": "Mini Hot Dog Coreano Seara 245g",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 6%",
-    "price": 15.99
-  },
-  {
-    "store": "Irani",
     "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
     "price": 79.9
   },
@@ -61,16 +51,6 @@
   },
   {
     "store": "Irani",
-    "name": "Suco Tampico Plus 2l Frutas Citricas",
-    "price": 8.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 18%",
-    "price": 10.99
-  },
-  {
-    "store": "Irani",
     "name": "Fio Dental Kess C/30 1998",
     "price": 7.99
   },
@@ -81,16 +61,6 @@
   },
   {
     "store": "Irani",
-    "name": "Chia Sabores Do Campo 120g",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 9%",
-    "price": 8.79
-  },
-  {
-    "store": "Irani",
     "name": "Fio Dental Kess 100m 2001",
     "price": 7.99
   },
@@ -98,16 +68,6 @@
     "store": "Irani",
     "name": "- 16%",
     "price": 9.49
-  },
-  {
-    "store": "Irani",
-    "name": "Petisco Frango Copacol Temp Congelado 1kg",
-    "price": 16.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 6%",
-    "price": 17.99
   },
   {
     "store": "Irani",
@@ -141,53 +101,23 @@
   },
   {
     "store": "Irani",
-    "name": "Saponáceo Cremoso Cif 450ml Original",
-    "price": 17.98
+    "name": "Sabonete Líq Premisse Refil 450ml Tang e Chá",
+    "price": 7.98
   },
   {
     "store": "Irani",
-    "name": "- 10%",
-    "price": 19.98
+    "name": "- 11%",
+    "price": 8.98
   },
   {
     "store": "Irani",
-    "name": "Bebida à Base De Soja Ades frutados 1l Abacaxi",
-    "price": 5.99
+    "name": "Sabonete Líq Premisse Refil 450ml Guar Açaí",
+    "price": 7.98
   },
   {
     "store": "Irani",
-    "name": "- 14%",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "Tintura Bio Extratus s/Amônia 135g Preto 10",
-    "price": 26.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 29%",
-    "price": 37.9
-  },
-  {
-    "store": "Irani",
-    "name": "Tintura Bio Extratus s/Amônia 135g Castanho Médio 40",
-    "price": 26.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 29%",
-    "price": 37.9
-  },
-  {
-    "store": "Irani",
-    "name": "Bebida à Base De Soja Ades 1l Uva",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 14%",
-    "price": 6.99
+    "name": "- 11%",
+    "price": 8.98
   },
   {
     "store": "Irani",
@@ -201,103 +131,173 @@
   },
   {
     "store": "Irani",
-    "name": "Condicionador Bio Extratus 250ml Tutano",
+    "name": "Sabonete Líq Premisse Refil 450ml Mor Hibi",
+    "price": 7.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 11%",
+    "price": 8.98
+  },
+  {
+    "store": "Irani",
+    "name": "Ração P/Roedores e Coelhos Tiny 300g",
     "price": 29.9
   },
   {
     "store": "Irani",
-    "name": "- 32%",
-    "price": 43.9
+    "name": "- 25%",
+    "price": 39.9
   },
   {
     "store": "Irani",
-    "name": "Schweppes 250ml Vidro Vodka Cítrus",
+    "name": "Creme para Pentear Yamasterol 200g Babosa",
+    "price": 7.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 9.39
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Monange 200ml Flor De Lavanda",
+    "price": 12.79
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Paixão 200ml Inspiradora",
+    "price": 12.79
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Paixão 200ml Irresistível",
+    "price": 12.79
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Creme Dental Sorriso Fresh 90g Gel Mnt Impact",
+    "price": 5.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 14%",
+    "price": 6.99
+  },
+  {
+    "store": "Irani",
+    "name": "Sabonete Hidratante Biocrema 90g Aveia/leite",
+    "price": 3.48
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 3.98
+  },
+  {
+    "store": "Irani",
+    "name": "Shampoo Clear Men 200ml Limpeza Diaria 2 em 1",
+    "price": 16.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 19%",
+    "price": 20.98
+  },
+  {
+    "store": "Irani",
+    "name": "Hidratante Paixão 200ml Tentadora",
+    "price": 12.79
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Shampoo Clear Men 200ml Ice Cool Menthol",
+    "price": 16.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 19%",
+    "price": 20.98
+  },
+  {
+    "store": "Irani",
+    "name": "Sabonete Hidratante Biocrema 90g Capim-Limão",
+    "price": 3.48
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 3.98
+  },
+  {
+    "store": "Irani",
+    "name": "Presunto Cozido Frimesa 200g Fatiado",
     "price": 4.99
   },
   {
     "store": "Irani",
-    "name": "- 24%",
-    "price": 6.59
+    "name": "- 17%",
+    "price": 5.99
   },
   {
     "store": "Irani",
-    "name": "Tintura Bio Extratus s/Amônia 135g Louro Escuro 60",
-    "price": 26.9
+    "name": "Shampoo Clear Men 200ml Limpeza Profunda",
+    "price": 16.98
   },
   {
     "store": "Irani",
-    "name": "- 29%",
-    "price": 37.9
+    "name": "- 19%",
+    "price": 20.98
   },
   {
     "store": "Irani",
-    "name": "Sh Bio Extratus 250ml+Mais Protecao",
-    "price": 38.9
+    "name": "Vinho Português Messias 750ml Porto Ruby",
+    "price": 69.9
   },
   {
     "store": "Irani",
-    "name": "- 20%",
-    "price": 48.9
+    "name": "- 13%",
+    "price": 79.9
   },
   {
     "store": "Irani",
-    "name": "Hidratante Bio Extratus 200g Corporal+Pitaya",
-    "price": 24.9
+    "name": "Sabonete Hidratante Biocrema 90g Flor Hibisco",
+    "price": 3.48
   },
   {
     "store": "Irani",
-    "name": "- 29%",
-    "price": 34.9
+    "name": "- 13%",
+    "price": 3.98
   },
   {
     "store": "Irani",
-    "name": "Sh Bio Extratus 250ml+Blond",
-    "price": 36.9
+    "name": "Vinho Português Casal Garcia 750ml Tinto",
+    "price": 59.9
   },
   {
     "store": "Irani",
-    "name": "- 29%",
-    "price": 51.9
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Corporal Bio Extratus 200g Corporal Camelina",
-    "price": 24.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 29%",
-    "price": 34.9
-  },
-  {
-    "store": "Irani",
-    "name": "Condicionador Bio Extratus 250ml Blond",
-    "price": 36.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 29%",
-    "price": 51.9
-  },
-  {
-    "store": "Irani",
-    "name": "Creme Silicone Bio Extratus 250ml Tutano",
-    "price": 44.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 55.9
-  },
-  {
-    "store": "Irani",
-    "name": "Be Use Bio Extratus 210ml Spray Reconstrutor",
-    "price": 58.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 25%",
-    "price": 78.9
+    "name": "- 14%",
+    "price": 69.9
   },
   {
     "store": "Festval",
@@ -366,11 +366,6 @@
   },
   {
     "store": "Festval",
-    "name": "Leite Batavo Pense Zero 1L",
-    "price": 14.99
-  },
-  {
-    "store": "Festval",
     "name": "Achocolatado Nescau Lata 350g",
     "price": 9.9
   },
@@ -378,6 +373,11 @@
     "store": "Festval",
     "name": "Suco de Laranja Festval 900ml",
     "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Iogurte Batavo Pense Zero 1,15Kg",
+    "price": 14.99
   },
   {
     "store": "Festval",
@@ -413,11 +413,6 @@
     "store": "Festval",
     "name": "Amaciante Concentrado Soft Plus Fragrâncias 1L",
     "price": 9.9
-  },
-  {
-    "store": "Festval",
-    "name": "Mortadela Seara Gourmet Fatiada 180g",
-    "price": 6.99
   },
   {
     "store": "Festval",
