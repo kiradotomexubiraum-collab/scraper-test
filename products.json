@@ -1,395 +1,5 @@
 [
   {
-    "store": "Irani",
-    "name": "Salame Ceratti 100g Italiano",
-    "price": 13.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 7%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
-    "price": 79.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 89.9
-  },
-  {
-    "store": "Irani",
-    "name": "Vinho Espanhol Freixenet 750ml Rioja Doc",
-    "price": 79.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 89.9
-  },
-  {
-    "store": "Irani",
-    "name": "Vinho Italiano Freixenet 750ml Chianti Doc",
-    "price": 89.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 18%",
-    "price": 109.9
-  },
-  {
-    "store": "Irani",
-    "name": "Filezinho Sassami Lar 700g",
-    "price": 15.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 6%",
-    "price": 16.99
-  },
-  {
-    "store": "Irani",
-    "name": "Fio Dental Kess C/30 1998",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 16%",
-    "price": 9.49
-  },
-  {
-    "store": "Irani",
-    "name": "Fio Dental Kess 100m 2001",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 16%",
-    "price": 9.49
-  },
-  {
-    "store": "Irani",
-    "name": "Frango a Passarinho Lar IQF 700g",
-    "price": 8.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 10%",
-    "price": 9.98
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Hidratante",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 3.98
-  },
-  {
-    "store": "Irani",
-    "name": "Queijo Ralado Gran Mestri 40g Parmesão Zero",
-    "price": 4.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 17%",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Tang e Chá",
-    "price": 7.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 8.98
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Guar Açaí",
-    "price": 7.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 8.98
-  },
-  {
-    "store": "Irani",
-    "name": "Tekitos Seara 300g Tradicional",
-    "price": 11.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 14.98
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Mor Hibi",
-    "price": 7.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 8.98
-  },
-  {
-    "store": "Irani",
-    "name": "Ração P/Roedores e Coelhos Tiny 300g",
-    "price": 29.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 25%",
-    "price": 39.9
-  },
-  {
-    "store": "Irani",
-    "name": "Creme para Pentear Yamasterol 200g Babosa",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 9.39
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Monange 200ml Flor De Lavanda",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Inspiradora",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Irresistível",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Creme Dental Sorriso Fresh 90g Gel Mnt Impact",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 14%",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Aveia/leite",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 3.98
-  },
-  {
-    "store": "Irani",
-    "name": "Shampoo Clear Men 200ml Limpeza Diaria 2 em 1",
-    "price": 16.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 19%",
-    "price": 20.98
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Tentadora",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Shampoo Clear Men 200ml Ice Cool Menthol",
-    "price": 16.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 19%",
-    "price": 20.98
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Capim-Limão",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 3.98
-  },
-  {
-    "store": "Irani",
-    "name": "Presunto Cozido Frimesa 200g Fatiado",
-    "price": 4.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 17%",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "Shampoo Clear Men 200ml Limpeza Profunda",
-    "price": 16.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 19%",
-    "price": 20.98
-  },
-  {
-    "store": "Irani",
-    "name": "Vinho Português Messias 750ml Porto Ruby",
-    "price": 69.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 79.9
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Flor Hibisco",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 3.98
-  },
-  {
-    "store": "Irani",
-    "name": "Vinho Português Casal Garcia 750ml Tinto",
-    "price": 59.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 14%",
-    "price": 69.9
-  },
-  {
-    "store": "Festval",
-    "name": "Arroz Branco Itasa 5Kg",
-    "price": 17.99
-  },
-  {
-    "store": "Festval",
-    "name": "Mamão Formosa Kg",
-    "price": 8.99
-  },
-  {
-    "store": "Festval",
-    "name": "Feijão Preto Itasa 1Kg",
-    "price": 5.85
-  },
-  {
-    "store": "Festval",
-    "name": "Lava Roupas Líquido Uau 3L",
-    "price": 24.9
-  },
-  {
-    "store": "Festval",
-    "name": "Óleo de Soja Suavit Pet 900ml",
-    "price": 6.99
-  },
-  {
-    "store": "Festval",
-    "name": "Leite Lider Tipos TP 1L",
-    "price": 3.99
-  },
-  {
-    "store": "Festval",
-    "name": "Linguiça Calabresa Frimesa kg",
-    "price": 13.9
-  },
-  {
-    "store": "Festval",
-    "name": "Azeite De Oliva Espanhol Mamma Bia Anfora 0,3% Ac. 500ml",
-    "price": 27.9
-  },
-  {
-    "store": "Festval",
-    "name": "Extrato de Tomate Elefante Pote 300g",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Detergente Girando Sol Fragrâncias 500ml",
-    "price": 1.98
-  },
-  {
-    "store": "Festval",
-    "name": "Queijo Mussarela Lactobom 150g",
-    "price": 6.99
-  },
-  {
-    "store": "Festval",
-    "name": "Farinha de Trigo Sol 5kg",
-    "price": 14.99
-  },
-  {
-    "store": "Festval",
-    "name": "Açúcar Alto Alegre Cristal Pacote 5kg",
-    "price": 15.99
-  },
-  {
-    "store": "Festval",
-    "name": "Achocolatado Nescau Lata 350g",
-    "price": 9.9
-  },
-  {
-    "store": "Festval",
-    "name": "Suco de Laranja Festval 900ml",
-    "price": 8.99
-  },
-  {
-    "store": "Festval",
-    "name": "Iogurte Batavo Pense Zero 1,15Kg",
-    "price": 14.99
-  },
-  {
-    "store": "Festval",
-    "name": "Filé de Coxa e Sobrecoxa IQF Copacol 800g",
-    "price": 11.99
-  },
-  {
-    "store": "Festval",
-    "name": "Queijo Mussarela Polenghi Fatiado ou Pedaço Kg",
-    "price": 37.9
-  },
-  {
     "store": "Festval",
     "name": "Nata Santa Clara 300g",
     "price": 10.99
@@ -458,5 +68,55 @@
     "store": "Festval",
     "name": "Sobrepaleta Coopavel Temperada Congelada KG",
     "price": 26.9
+  },
+  {
+    "store": "Festval",
+    "name": "Maçã Fuji Kg",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Ameixa Importada Kg",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Banana Prata Kg",
+    "price": 3.99
+  },
+  {
+    "store": "Festval",
+    "name": "Pêssego Nacional Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Brócolis Unidade",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Leite Frimesa TP Tipos 1L",
+    "price": 4.79
+  },
+  {
+    "store": "Festval",
+    "name": "Coxão Mole Bovino Padrão Beef Pedaço Kg",
+    "price": 47.9
+  },
+  {
+    "store": "Festval",
+    "name": "Uva Verde Bandeja 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Cogumelo Shimeji Preto Urakami Bandeja 200g",
+    "price": 7.98
+  },
+  {
+    "store": "Festval",
+    "name": "Figo Roxo Bandeja 250g",
+    "price": 7.98
   }
 ]
