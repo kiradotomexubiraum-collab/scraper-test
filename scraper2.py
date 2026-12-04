@@ -1,6 +1,9 @@
 from playwright.sync_api import sync_playwright
 import json
 import re
+import os
+
+FILE = "products.json"
 
 categories = [
     "https://muffataosupermercado.instabuy.com.br/cat/Frutas-Legumes-e-Verduras",
@@ -15,86 +18,77 @@ categories = [
     "https://muffataosupermercado.instabuy.com.br/cat/Padaria"
 ]
 
+if os.path.exists(FILE):
+    with open(FILE, "r", encoding="utf-8") as f:
+        try:
+            existing = json.load(f)
+        except Exception:
+            existing = []
+else:
+    existing = []
+
+existing = [p for p in existing if p.get("store") != "Muffatao"]
+
 products = []
+seen = set()
 
 ignore_words = [
     "ver todos", "ofertas", "categorias",
-    "buscar", "menu", "carrinho"
+    "buscar", "menu", "carrinho", "adicionar", "entrar"
 ]
 
-with sync_playwright() as p:
+def normalize(text):
+    return re.sub(r"\s+", " ", text.lower().strip())
 
+with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
     page = browser.new_page()
 
     for url in categories:
-
         print("Scraping:", url)
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(3000)
 
-        page.goto(url)
-        page.wait_for_timeout(500)
+            for _ in range(8):
+                page.mouse.wheel(0, 10000)
+                page.wait_for_timeout(600)
 
-        # scroll to load products
-        for i in range(6):
-            page.mouse.wheel(0, 10000)
-            page.wait_for_timeout(500)
+            text = page.inner_text("body")
+            lines = [l.strip() for l in text.split("\n") if l.strip()]
 
-        text = page.inner_text("body")
-        lines = text.split("\n")
+            current_name = None
 
-        current_name = None
+            for line in lines:
+                lower = line.lower()
 
-        for line in lines:
+                if any(word in lower for word in ignore_words):
+                    continue
 
-            line = line.strip()
-
-            if not line:
-                continue
-
-            lower = line.lower()
-
-            if any(word in lower for word in ignore_words):
-                continue
-
-            if "R$" in line and current_name:
-
-                price_text = re.sub(r"[^0-9,]", "", line)
-
-                if price_text:
-
-                    price = float(price_text.replace(",", "."))
-
-                    products.append({
-                        "store": "Muffatao",
-                        "name": current_name,
-                        "price": price
-                    })
-
-                    current_name = None
-
-            else:
-
-                if (
-                    len(line) > 6
-                    and "R$" not in line
-                    and not line.isupper()
-                ):
-                    current_name = line
-
+                if "R$" in line and current_name:
+                    match = re.search(r"R\$\s*([0-9]+[.,][0-9]{2})", line)
+                    if match:
+                        price = float(match.group(1).replace(",", "."))
+                        key = (normalize(current_name), round(price, 2), "muffatao")
+                        if key not in seen:
+                            seen.add(key)
+                            products.append({
+                                "store": "Muffatao",
+                                "name": re.sub(r"\s+", " ", current_name).strip(),
+                                "price": price
+                            })
+                        current_name = None
+                else:
+                    if len(line) > 5 and "R$" not in line:
+                        current_name = line
+        except Exception as e:
+            print(f"⚠️ Erro em {url}: {e}")
 
     browser.close()
 
+final_products = existing + products
 
-# merge with existing products
-try:
-    with open("products.json", "r", encoding="utf-8") as f:
-        existing = json.load(f)
-except:
-    existing = []
+with open(FILE, "w", encoding="utf-8") as f:
+    json.dump(final_products, f, ensure_ascii=False, indent=2)
 
-existing.extend(products)
-
-with open("products.json", "w", encoding="utf-8") as f:
-    json.dump(existing, f, ensure_ascii=False, indent=2)
-
-print("Muffatao categories scraped")
+print(f"✅ Saved {len(products)} Muffatao products (total: {len(final_products)})")

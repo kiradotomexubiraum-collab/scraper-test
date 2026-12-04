@@ -5,57 +5,48 @@ import os
 
 FILE = "products.json"
 
-# 🟢 LOAD EXISTING DATA
 if os.path.exists(FILE):
     with open(FILE, "r", encoding="utf-8") as f:
-        existing = json.load(f)
+        try:
+            existing = json.load(f)
+        except Exception:
+            existing = []
 else:
     existing = []
 
-# 🟢 REMOVE OLD FESTVAL DATA
 existing = [p for p in existing if p.get("store") != "Festval"]
 
-# 🟢 DEDUP TRACKER
 seen = set()
 new_products = []
 
 def normalize(text):
-    return (
-        text.lower()
-        .strip()
-        .replace("\n", " ")
-    )
+    return re.sub(r"\s+", " ", text.lower().strip())
 
 with sync_playwright() as p:
-
     browser = p.chromium.launch(headless=True)
     page = browser.new_page()
 
-    page.goto("https://superfestval.com.br")
-    page.wait_for_timeout(1000)
+    page.goto("https://superfestval.com.br", wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(2000)
 
-    # 🟢 AUTO SELECT CITY
     try:
-        page.click("text=Cascavel", timeout=500)
-    except:
+        page.click("text=Cascavel", timeout=2000)
+    except Exception:
         pass
 
-    page.wait_for_timeout(1000)
+    page.wait_for_timeout(1500)
 
-    # 🟢 OPEN OFERTAS
     try:
-        page.click("text=Ofertas", timeout=500)
-    except:
+        page.click("text=Ofertas", timeout=2000)
+    except Exception:
         pass
 
-    page.wait_for_timeout(1000)
+    page.wait_for_timeout(2000)
 
-    # 🟢 SCROLL
-    for _ in range(6):
+    for _ in range(8):
         page.mouse.wheel(0, 10000)
-        page.wait_for_timeout(500)
+        page.wait_for_timeout(600)
 
-    # 🟢 EXTRACT
     cards = page.locator("*:has-text('R$')")
     count = cards.count()
 
@@ -66,50 +57,39 @@ with sync_playwright() as p:
             if "CATEGORIAS" in text.upper():
                 continue
 
-            lines = text.split("\n")
+            lines = [l.strip() for l in text.split("\n") if l.strip()]
 
             name = None
             price = None
 
             for line in lines:
                 if "R$" in line:
-                    match = re.search(r"R\$ ?([0-9]+,[0-9]+)", line)
+                    match = re.search(r"R\$\s*([0-9]+[.,][0-9]{2})", line)
                     if match:
                         price = float(match.group(1).replace(",", "."))
                 else:
                     if len(line) > 5 and not name:
-                        name = line.strip()
+                        name = line
 
             if name and price:
-
-                key = (
-                    normalize(name),
-                    round(price, 2),
-                    "festval"
-                )
-
-                # 🟢 REMOVE DUPLICATES HERE
+                key = (normalize(name), round(price, 2), "festval")
                 if key in seen:
                     continue
-
                 seen.add(key)
 
                 new_products.append({
                     "store": "Festval",
-                    "name": name.strip(),
+                    "name": re.sub(r"\s+", " ", name).strip(),
                     "price": price
                 })
-
-        except:
+        except Exception:
             pass
 
     browser.close()
 
-# 🟢 MERGE DATA
 final_products = existing + new_products
 
-# 🟢 SAVE JSON
 with open(FILE, "w", encoding="utf-8") as f:
     json.dump(final_products, f, ensure_ascii=False, indent=2)
 
-print(f"✅ Saved {len(new_products)} Festval products (no duplicates)")
+print(f"✅ Saved {len(new_products)} Festval products (total: {len(final_products)})")

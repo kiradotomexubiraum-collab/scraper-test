@@ -7,13 +7,14 @@ fetch("products.json")
     products = data;
     window.products = data;
     console.log("Loaded products:", products);
+    searchProduct();
 })
 .catch(err => console.error("Error loading products:", err));
 
 
 // 🟢 NORMALIZE FUNCTION (fix case, accents, spaces)
 function normalize(text){
-    return text
+    return String(text || "")
         .toLowerCase()
         .trim()
         .normalize("NFD")
@@ -68,10 +69,9 @@ window.searchProduct = function(){
 
         // highlight cheapest overall
         if(i === 0){
-            row.style.backgroundColor = "#d4ffd4";
-        }
-        if(i > 0){
-            row.style.backgroundColor = "000000";
+            row.style.backgroundColor = "#1e3a2f";
+        } else {
+            row.style.backgroundColor = "#1a1d24";
         }
 
         // clean product name (fix broken spacing)
