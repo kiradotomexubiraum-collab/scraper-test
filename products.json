@@ -76,52 +76,42 @@
   },
   {
     "store": "Festval",
-    "name": "Maçã Fuji Kg",
-    "price": 7.99
+    "name": "Arroz Parboilizado Rampinelli 5Kg",
+    "price": 18.99
   },
   {
     "store": "Festval",
-    "name": "Ameixa Importada Kg",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Banana Prata Kg",
+    "name": "Cerveja Heineken Lata 350ml",
     "price": 3.99
   },
   {
     "store": "Festval",
-    "name": "Pêssego Nacional Kg",
-    "price": 8.99
+    "name": "Corte Americano Bovino Padrão Beef Peça A Vácuo KG",
+    "price": 39.9
   },
   {
     "store": "Festval",
-    "name": "Brócolis Unidade",
-    "price": 5.99
+    "name": "Azeite De Oliva Espanhol Mamma Bia Anfora 0,3% Ac. 500ml",
+    "price": 29.9
   },
   {
     "store": "Festval",
-    "name": "Leite Frimesa TP Tipos 1L",
-    "price": 4.79
+    "name": "Café 3 Corações Gourmet Tipos 250g",
+    "price": 17.99
   },
   {
     "store": "Festval",
-    "name": "Coxão Mole Bovino Padrão Beef Pedaço Kg",
-    "price": 47.9
+    "name": "Filé Sete Bovino Padrão Beef KG",
+    "price": 45.9
   },
   {
     "store": "Festval",
-    "name": "Uva Verde Bandeja 500g",
-    "price": 9.98
+    "name": "Arroz Italiano Mamma Bia Arbóreo ou Carnaroli 1Kg",
+    "price": 18.99
   },
   {
     "store": "Festval",
-    "name": "Cogumelo Shimeji Preto Urakami Bandeja 200g",
-    "price": 7.98
-  },
-  {
-    "store": "Festval",
-    "name": "Figo Roxo Bandeja 250g",
-    "price": 7.98
+    "name": "Fralda MamyPoko Cuidado Total Tamanhos",
+    "price": 79.9
   }
 ]
