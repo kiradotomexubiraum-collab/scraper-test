@@ -1,13 +1,58 @@
 [
   {
     "store": "Festval",
-    "name": "Nata Santa Clara 300g",
+    "name": "Linguiça Calabresa Frimesa kg",
+    "price": 13.99
+  },
+  {
+    "store": "Festval",
+    "name": "Paleta Bovina Padrão Beef Simples Resfriada kg",
+    "price": 39.9
+  },
+  {
+    "store": "Festval",
+    "name": "Massa Mezzani Talharim ou Tagliatelle 500g",
     "price": 10.99
   },
   {
     "store": "Festval",
-    "name": "Café Caboclo Tipos a Vácuo 500g",
-    "price": 19.9
+    "name": "Filé de Peito de Frango Copacol IQF 800g",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Achocolatado em Pó 3 Corações lata 350g",
+    "price": 7.98
+  },
+  {
+    "store": "Festval",
+    "name": "Iogurte Danone Sabores 1.250 Kg",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Amaciante Concentrado Downy Fragrâncias 1,5 L",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Queijo Mussarela Frimesa Fatiado 150g",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Peito de Frango Congelado Kg",
+    "price": 13.99
+  },
+  {
+    "store": "Festval",
+    "name": "Arroz Parboilizado Sabor Sul 5kg",
+    "price": 18.99
+  },
+  {
+    "store": "Festval",
+    "name": "Lasanha Copacol Sabores 600g",
+    "price": 10.9
   },
   {
     "store": "Festval",
@@ -16,13 +61,58 @@
   },
   {
     "store": "Festval",
+    "name": "Maionese Hellmanns 500g Pote",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Água Mineral Sferriê Sem Gás 510ml",
+    "price": 1.19
+  },
+  {
+    "store": "Festval",
+    "name": "Lava Roupas Girando Sol Líquido Fragrâncias 2l",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Iogurte Grego Vigor 90g Sabores",
+    "price": 2.99
+  },
+  {
+    "store": "Festval",
+    "name": "Molho de Tomate Fugini Sachê 300g",
+    "price": 2.39
+  },
+  {
+    "store": "Festval",
+    "name": "Iogurte Frimesa Copo Sabores 165g",
+    "price": 2.89
+  },
+  {
+    "store": "Festval",
     "name": "Requeijão Tradicional Vigor 200g",
     "price": 7.99
   },
   {
     "store": "Festval",
-    "name": "Amaciante Concentrado Soft Plus Fragrâncias 1L",
-    "price": 9.9
+    "name": "Açúcar Cristal Alto Alegre 2kg",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Presunto Frimesa Cozido Fatiado 200g",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Coxa Com Sobrecoxa de Frango Coopavel Congelada Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Mortadela Seara Gourmet Fatiada 180g",
+    "price": 6.99
   },
   {
     "store": "Festval",
@@ -31,23 +121,8 @@
   },
   {
     "store": "Festval",
-    "name": "Farinha de Trigo Esp. Anaconda 5kg",
-    "price": 18.99
-  },
-  {
-    "store": "Festval",
-    "name": "Arroz Parboilizado Prato Fino 5kg",
-    "price": 29.98
-  },
-  {
-    "store": "Festval",
     "name": "Leite Frimesa Zero Lactose TP 1L",
     "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Iogurte Batavo Pense Zero 1,15Kg",
-    "price": 16.99
   },
   {
     "store": "Festval",
@@ -56,62 +131,7 @@
   },
   {
     "store": "Festval",
-    "name": "Lombo Coopavel Temperado Congelado KG",
-    "price": 26.9
-  },
-  {
-    "store": "Festval",
-    "name": "Panceta Coopavel Temperada Congelada KG",
-    "price": 26.9
-  },
-  {
-    "store": "Festval",
-    "name": "Sobrepaleta Coopavel Temperada Congelada KG",
-    "price": 26.9
-  },
-  {
-    "store": "Festval",
-    "name": "Mortadela Tradicional Fatiada Seara 180g",
-    "price": 6.99
-  },
-  {
-    "store": "Festval",
-    "name": "Fraldinha Bovina Reserva Peça a Vácuo KG",
-    "price": 59.9
-  },
-  {
-    "store": "Festval",
-    "name": "Nata Santa Clara 300g",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Bebida Láctea 3 Corações Power Whey 15g de Proteínas Sabores TP 250ml",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Filé Mignon Suíno Coopavel Kg",
-    "price": 19.9
-  },
-  {
-    "store": "Festval",
-    "name": "Queijo Tipo Burrata de Bufala Bom Destino 120G",
-    "price": 13.99
-  },
-  {
-    "store": "Festval",
-    "name": "Palmito Jandel Rodelas 300g",
-    "price": 12.99
-  },
-  {
-    "store": "Festval",
-    "name": "Bacon Seara Fatiado 250g",
-    "price": 16.99
-  },
-  {
-    "store": "Festval",
-    "name": "Body Splash Joli Joli Fragrâncias 200 ml",
-    "price": 49.9
+    "name": "Bebida Láctea YoPRO Proteína 15g Sabores Danone 250ml",
+    "price": 7.99
   }
 ]
