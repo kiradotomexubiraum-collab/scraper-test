@@ -1,6 +1,71 @@
 [
   {
     "store": "Irani",
+    "name": "+5 cx",
+    "price": 1.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 20%",
+    "price": 2.49
+  },
+  {
+    "store": "Irani",
+    "name": "Refrigerante Coca-Cola Sem Açúcar 2L",
+    "price": 10.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 8%",
+    "price": 11.99
+  },
+  {
+    "store": "Irani",
+    "name": "Cappuccino Lor 20,3g Sachet Baunilha",
+    "price": 1.99
+  },
+  {
+    "store": "Irani",
+    "name": "Salame Ceratti 100g Italiano",
+    "price": 13.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 7%",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Batata Pringles 104g Original",
+    "price": 8.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 10%",
+    "price": 9.99
+  },
+  {
+    "store": "Irani",
+    "name": "Bombom Ferrero Rocher c/8",
+    "price": 29.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 9%",
+    "price": 32.9
+  },
+  {
+    "store": "Irani",
+    "name": "Uva Thompson Ks Big 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 9%",
+    "price": 10.99
+  },
+  {
+    "store": "Irani",
     "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
     "price": 79.9
   },
@@ -26,6 +91,16 @@
   },
   {
     "store": "Irani",
+    "name": "Filezinho Sassami Lar 700g",
+    "price": 15.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 6%",
+    "price": 16.99
+  },
+  {
+    "store": "Irani",
     "name": "Fio Dental Kess C/30 1998",
     "price": 7.99
   },
@@ -36,8 +111,73 @@
   },
   {
     "store": "Irani",
+    "name": "Amaciante Soft Plus 2L Rosa Lavanda",
+    "price": 7.29
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 8.39
+  },
+  {
+    "store": "Irani",
+    "name": "Batata Doce Roxa Kg",
+    "price": 2.49
+  },
+  {
+    "store": "Irani",
+    "name": "- 17%",
+    "price": 2.99
+  },
+  {
+    "store": "Irani",
     "name": "Fio Dental Kess 100m 2001",
     "price": 7.99
+  },
+  {
+    "store": "Irani",
+    "name": "Batata Monalisa Kg",
+    "price": 4.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 17%",
+    "price": 5.99
+  },
+  {
+    "store": "Irani",
+    "name": "Ovo Vermelho C/30 Carminatti",
+    "price": 12.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 7%",
+    "price": 13.99
+  },
+  {
+    "store": "Irani",
+    "name": "Filé de Tilápia Cvale 800g",
+    "price": 39.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 2%",
+    "price": 40.98
+  },
+  {
+    "store": "Irani",
+    "name": "Água Mineral Crystal Sem Gás 1.5L",
+    "price": 2.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 25%",
+    "price": 3.99
+  },
+  {
+    "store": "Irani",
+    "name": "Água Mineral Crystal Com Gás 1,5 L",
+    "price": 2.99
   },
   {
     "store": "Irani",
@@ -56,213 +196,58 @@
   },
   {
     "store": "Irani",
-    "name": "- 17%",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "Salgadinho Cheetos 160g Super Cheddar",
-    "price": 11.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 14%",
-    "price": 13.99
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Tang e Chá",
-    "price": 7.98
+    "name": "Maçã Gala Kg",
+    "price": 7.99
   },
   {
     "store": "Irani",
     "name": "- 11%",
-    "price": 8.98
+    "price": 8.99
   },
   {
     "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Guar Açaí",
-    "price": 7.98
-  },
-  {
-    "store": "Irani",
-    "name": "Schweppes 250ml Vidro Vodka Cítrus",
-    "price": 5.49
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 6.49
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Líq Premisse Refil 450ml Mor Hibi",
-    "price": 7.98
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Coca-Cola + Fanta Laranja 2L",
-    "price": 17.49
-  },
-  {
-    "store": "Irani",
-    "name": "- 10%",
-    "price": 19.49
-  },
-  {
-    "store": "Irani",
-    "name": "Ração P/Roedores e Coelhos Tiny 300g",
-    "price": 29.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 25%",
-    "price": 39.9
-  },
-  {
-    "store": "Irani",
-    "name": "Creme para Pentear Yamasterol 200g Babosa",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 9.39
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Monange 200ml Flor De Lavanda",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 14.99
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Inspiradora",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Irresistível",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Preto 20",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 29.98
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Castanho Escuro 30",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "Creme Dental Sorriso Fresh 90g Gel Mnt Impact",
-    "price": 5.99
+    "name": "Macarrão C/Ovos Renata 500g Fidelinho 10",
+    "price": 4.29
   },
   {
     "store": "Irani",
     "name": "- 14%",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Aveia/leite",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Castanho Claro 50",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Chocolate 67",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Louro Medio 70",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "Hidratante Paixão 200ml Tentadora",
-    "price": 12.79
-  },
-  {
-    "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Castanho Sedução 537",
-    "price": 23.98
-  },
-  {
-    "store": "Irani",
-    "name": "Presunto Cozido Frimesa 200g Fatiado",
     "price": 4.99
   },
   {
     "store": "Irani",
-    "name": "Tinta de Cabelo Koleston Louro Escuro 60",
-    "price": 23.98
+    "name": "Macarrão C/Ovos Renata 500g Concha",
+    "price": 4.29
   },
   {
     "store": "Irani",
-    "name": "Vinho Português Messias 750ml Porto Ruby",
-    "price": 69.9
+    "name": "Macarrão C/Ovos Renata 500g Parafuso 2",
+    "price": 4.29
   },
   {
     "store": "Irani",
-    "name": "- 13%",
-    "price": 79.9
+    "name": "Macarrão C/Ovos Renata 500g Padre Nosso",
+    "price": 4.29
   },
   {
-    "store": "Festval",
-    "name": "Linguiça Calabresa Frimesa kg",
-    "price": 13.99
+    "store": "Irani",
+    "name": "Refresco Mid 20g Maracujá",
+    "price": 0.95
   },
   {
-    "store": "Festval",
-    "name": "Paleta Bovina Padrão Beef Simples Resfriada kg",
-    "price": 39.9
+    "store": "Irani",
+    "name": "- 10%",
+    "price": 1.05
   },
   {
-    "store": "Festval",
-    "name": "Massa Mezzani Talharim ou Tagliatelle 500g",
-    "price": 10.99
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Ave Maria",
+    "price": 4.29
   },
   {
-    "store": "Festval",
-    "name": "Filé de Peito de Frango Copacol IQF 800g",
-    "price": 14.99
-  },
-  {
-    "store": "Festval",
-    "name": "Achocolatado em Pó 3 Corações lata 350g",
-    "price": 7.98
-  },
-  {
-    "store": "Festval",
-    "name": "Iogurte Danone Sabores 1.250 Kg",
-    "price": 14.99
-  },
-  {
-    "store": "Festval",
-    "name": "Amaciante Concentrado Downy Fragrâncias 1,5 L",
-    "price": 24.9
-  },
-  {
-    "store": "Festval",
-    "name": "Queijo Mussarela Frimesa Fatiado 150g",
-    "price": 7.99
+    "store": "Irani",
+    "name": "Mac C/Ovos Renata 500g Alfabeto Descolado",
+    "price": 4.29
   },
   {
     "store": "Festval",
@@ -358,5 +343,100 @@
     "store": "Festval",
     "name": "Bebida Láctea YoPRO Proteína 15g Sabores Danone 250ml",
     "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Batata-doce Roxa Kg",
+    "price": 2.99
+  },
+  {
+    "store": "Festval",
+    "name": "Mamão Formosa Kg",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Melão Amarelo Kg",
+    "price": 4.99
+  },
+  {
+    "store": "Festval",
+    "name": "Pêssego Nacional Kg",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Lichia Bandeja",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Limão Taiti Kg",
+    "price": 4.99
+  },
+  {
+    "store": "Festval",
+    "name": "Pitaya Unidade",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Pimentão vermelho ou amarelo kg",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Uva Niágara Bandeja 500g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Ovos Caipiras Happy Eggs Caixa com 20 Unidades",
+    "price": 13.98
+  },
+  {
+    "store": "Festval",
+    "name": "Mini Tangerina Salute 800g",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Sparkling Argentino Aparo 750ml",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Chileno Tinto Santa Ema Barrel Reserva 750ml",
+    "price": 44.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Argentino La Mascota Tipos 750ml",
+    "price": 44.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Francês Dufouleur Tipos 750ml",
+    "price": 49.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Chileno Balduzzi Reserva Tipos 750ML",
+    "price": 34.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
+    "price": 79.0
+  },
+  {
+    "store": "Festval",
+    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ML",
+    "price": 44.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Americano Artesa Los Carneros 750ml",
+    "price": 119.0
   }
 ]
