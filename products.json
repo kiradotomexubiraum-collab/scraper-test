@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "+5 cx",
+    "name": "Clube",
     "price": 1.99
   },
   {
@@ -191,11 +191,6 @@
   },
   {
     "store": "Irani",
-    "name": "Queijo Ralado Gran Mestri 40g Parmesão Zero",
-    "price": 4.99
-  },
-  {
-    "store": "Irani",
     "name": "Maçã Gala Kg",
     "price": 7.99
   },
@@ -247,6 +242,11 @@
   {
     "store": "Irani",
     "name": "Mac C/Ovos Renata 500g Alfabeto Descolado",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Espaguete 9",
     "price": 4.29
   },
   {
@@ -391,7 +391,7 @@
   },
   {
     "store": "Festval",
-    "name": "Ovos Caipiras Happy Eggs Caixa com 20 Unidades",
+    "name": "Ovos Vermelhos Happy Eggs Caixa c/ 20 Unidades",
     "price": 13.98
   },
   {
@@ -416,6 +416,11 @@
   },
   {
     "store": "Festval",
+    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ml",
+    "price": 44.9
+  },
+  {
+    "store": "Festval",
     "name": "Vinho Francês Dufouleur Tipos 750ml",
     "price": 49.0
   },
@@ -428,11 +433,6 @@
     "store": "Festval",
     "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
     "price": 79.0
-  },
-  {
-    "store": "Festval",
-    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ML",
-    "price": 44.9
   },
   {
     "store": "Festval",
