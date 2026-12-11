@@ -56,16 +56,6 @@
   },
   {
     "store": "Irani",
-    "name": "Uva Thompson Ks Big 500g",
-    "price": 9.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 9%",
-    "price": 10.99
-  },
-  {
-    "store": "Irani",
     "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
     "price": 79.9
   },
@@ -101,16 +91,6 @@
   },
   {
     "store": "Irani",
-    "name": "Fio Dental Kess C/30 1998",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 16%",
-    "price": 9.49
-  },
-  {
-    "store": "Irani",
     "name": "Amaciante Soft Plus 2L Rosa Lavanda",
     "price": 7.29
   },
@@ -118,41 +98,6 @@
     "store": "Irani",
     "name": "- 13%",
     "price": 8.39
-  },
-  {
-    "store": "Irani",
-    "name": "Batata Doce Roxa Kg",
-    "price": 2.49
-  },
-  {
-    "store": "Irani",
-    "name": "- 17%",
-    "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "Fio Dental Kess 100m 2001",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "Batata Monalisa Kg",
-    "price": 4.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 17%",
-    "price": 5.99
-  },
-  {
-    "store": "Irani",
-    "name": "Ovo Vermelho C/30 Carminatti",
-    "price": 12.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 7%",
-    "price": 13.99
   },
   {
     "store": "Irani",
@@ -178,26 +123,6 @@
     "store": "Irani",
     "name": "Água Mineral Crystal Com Gás 1,5 L",
     "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "Sabonete Hidratante Biocrema 90g Hidratante",
-    "price": 3.48
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 3.98
-  },
-  {
-    "store": "Irani",
-    "name": "Maçã Gala Kg",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 11%",
-    "price": 8.99
   },
   {
     "store": "Irani",
@@ -248,6 +173,71 @@
     "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Espaguete 9",
     "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Pena",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Refresco Mid 20g Morango",
+    "price": 0.95
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Espaguete 8",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Salgadinho Cheetos 160g Super Cheddar",
+    "price": 11.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 14%",
+    "price": 13.99
+  },
+  {
+    "store": "Irani",
+    "name": "Tintura Bio Extratus s/Amônia 135g Preto 10",
+    "price": 29.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 21%",
+    "price": 37.9
+  },
+  {
+    "store": "Irani",
+    "name": "Sabonete Líq Premisse Refil 450ml Tang e Chá",
+    "price": 7.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 11%",
+    "price": 8.98
+  },
+  {
+    "store": "Irani",
+    "name": "Pão Visconti 400g Tradicional",
+    "price": 3.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 32%",
+    "price": 5.89
+  },
+  {
+    "store": "Irani",
+    "name": "Pizza Seara 460g Calabresa",
+    "price": 18.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 5%",
+    "price": 19.98
   },
   {
     "store": "Festval",
@@ -346,61 +336,6 @@
   },
   {
     "store": "Festval",
-    "name": "Batata-doce Roxa Kg",
-    "price": 2.99
-  },
-  {
-    "store": "Festval",
-    "name": "Mamão Formosa Kg",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Melão Amarelo Kg",
-    "price": 4.99
-  },
-  {
-    "store": "Festval",
-    "name": "Pêssego Nacional Kg",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Lichia Bandeja",
-    "price": 19.98
-  },
-  {
-    "store": "Festval",
-    "name": "Limão Taiti Kg",
-    "price": 4.99
-  },
-  {
-    "store": "Festval",
-    "name": "Pitaya Unidade",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Pimentão vermelho ou amarelo kg",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Uva Niágara Bandeja 500g",
-    "price": 6.99
-  },
-  {
-    "store": "Festval",
-    "name": "Ovos Vermelhos Happy Eggs Caixa c/ 20 Unidades",
-    "price": 13.98
-  },
-  {
-    "store": "Festval",
-    "name": "Mini Tangerina Salute 800g",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
     "name": "Sparkling Argentino Aparo 750ml",
     "price": 24.9
   },
@@ -438,5 +373,105 @@
     "store": "Festval",
     "name": "Vinho Americano Artesa Los Carneros 750ml",
     "price": 119.0
+  },
+  {
+    "store": "Festval",
+    "name": "Arroz Branco Itasa 5Kg",
+    "price": 17.99
+  },
+  {
+    "store": "Festval",
+    "name": "Macarrão Com Ovos Todeschini (Pena/Parafuso/Spaghettini) 500g",
+    "price": 2.99
+  },
+  {
+    "store": "Festval",
+    "name": "Requeijão Catupiry Tradicional 200g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Feijão Preto Pontarollo 1KG",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Lava Roupas Líquido Uau 3L",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Óleo de Soja Suavit Pet 900ml",
+    "price": 6.59
+  },
+  {
+    "store": "Festval",
+    "name": "Filé de Tilápia Copacol IQF 800g",
+    "price": 33.9
+  },
+  {
+    "store": "Festval",
+    "name": "Leite Lider Tipos TP 1L",
+    "price": 3.99
+  },
+  {
+    "store": "Festval",
+    "name": "Moscatel Aurora Branco ou Rosé 750ml",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Farinha de Trigo Bonina 5KG",
+    "price": 16.99
+  },
+  {
+    "store": "Festval",
+    "name": "Açúcar Alto Alegre Cristal Pacote 5kg",
+    "price": 15.99
+  },
+  {
+    "store": "Festval",
+    "name": "Uva Verde Doce Uva Bandeja 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Bife Ancho Bovino Maturatta Peça A Vácuo Kg",
+    "price": 59.9
+  },
+  {
+    "store": "Festval",
+    "name": "Amaciante Concentrado Girando Sol Fragrâncias 1L",
+    "price": 14.9
+  },
+  {
+    "store": "Festval",
+    "name": "Kit Eudora Siàge Shampoo 250ml + Condicionador 125ml Tipos",
+    "price": 59.9
+  },
+  {
+    "store": "Festval",
+    "name": "Abacaxi Pérola Doce Mel Unidade",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Queijo Mussarela Festval 150g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Mortadela Bologna Perdigão Ouro Fatiada 200g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Desodorante Aerosol Dove 250ml",
+    "price": 23.9
+  },
+  {
+    "store": "Festval",
+    "name": "Pilha Duracell Alcalina AA c/ 4un ou AAA palito c/ 4un",
+    "price": 24.9
   }
 ]
