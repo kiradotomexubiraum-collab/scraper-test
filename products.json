@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "Clube",
+    "name": "+5 cx",
     "price": 1.99
   },
   {
@@ -33,6 +33,16 @@
     "store": "Irani",
     "name": "- 7%",
     "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "Mini Hot Dog Coreano Seara 245g",
+    "price": 14.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 6%",
+    "price": 15.99
   },
   {
     "store": "Irani",
@@ -221,23 +231,13 @@
   },
   {
     "store": "Irani",
-    "name": "Salgadinho Cheetos 160g Super Cheddar",
-    "price": 11.99
+    "name": "Bebida à Base De Soja Ades frutados 1l Abacaxi",
+    "price": 5.99
   },
   {
     "store": "Irani",
     "name": "- 14%",
-    "price": 13.99
-  },
-  {
-    "store": "Irani",
-    "name": "Tintura Bio Extratus s/Amônia 135g Preto 10",
-    "price": 29.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 21%",
-    "price": 37.9
+    "price": 6.99
   },
   {
     "store": "Festval",
