@@ -136,16 +136,6 @@
   },
   {
     "store": "Irani",
-    "name": "Papel Higiênico Mili 20m C/12 Tripla Soft Air",
-    "price": 17.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 22%",
-    "price": 22.9
-  },
-  {
-    "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Fidelinho 10",
     "price": 4.29
   },
@@ -178,16 +168,6 @@
     "store": "Irani",
     "name": "- 10%",
     "price": 1.05
-  },
-  {
-    "store": "Irani",
-    "name": "Café Caboclo 500g Vácuo Extra Forte",
-    "price": 19.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 5%",
-    "price": 20.9
   },
   {
     "store": "Irani",
@@ -231,13 +211,33 @@
   },
   {
     "store": "Irani",
-    "name": "Bebida à Base De Soja Ades frutados 1l Abacaxi",
-    "price": 5.99
+    "name": "Tintura Bio Extratus s/Amônia 135g Preto 10",
+    "price": 29.9
   },
   {
     "store": "Irani",
-    "name": "- 14%",
-    "price": 6.99
+    "name": "- 21%",
+    "price": 37.9
+  },
+  {
+    "store": "Irani",
+    "name": "Pizza Seara 460g Calabresa",
+    "price": 18.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 5%",
+    "price": 19.98
+  },
+  {
+    "store": "Irani",
+    "name": "Refrigerante Coca-Cola Pet 600ml Original",
+    "price": 4.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 17%",
+    "price": 5.99
   },
   {
     "store": "Festval",
