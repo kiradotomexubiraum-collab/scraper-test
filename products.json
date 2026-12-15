@@ -11,6 +11,16 @@
   },
   {
     "store": "Irani",
+    "name": "Uva Vitória Ks Big 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 9%",
+    "price": 10.98
+  },
+  {
+    "store": "Irani",
     "name": "Refrigerante Coca-Cola Sem Açúcar 2L",
     "price": 10.99
   },
@@ -66,7 +76,22 @@
   },
   {
     "store": "Irani",
-    "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
+    "name": "Uva Thompson Ks Big 500g",
+    "price": 9.98
+  },
+  {
+    "store": "Irani",
+    "name": "Espumante Mia 750ml Moscato Pink",
+    "price": 59.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 14%",
+    "price": 69.9
+  },
+  {
+    "store": "Irani",
+    "name": "Espumante Cava Freixenet 750ml Rosado Brut",
     "price": 79.9
   },
   {
@@ -76,8 +101,23 @@
   },
   {
     "store": "Irani",
+    "name": "Vinho Italia Freixenet 750ml Italian Rose Doc",
+    "price": 79.9
+  },
+  {
+    "store": "Irani",
     "name": "Vinho Espanhol Freixenet 750ml Rioja Doc",
     "price": 79.9
+  },
+  {
+    "store": "Irani",
+    "name": "Espumante C Freixenet 750ml Ice Rose Demi-Sec",
+    "price": 84.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 11%",
+    "price": 94.9
   },
   {
     "store": "Irani",
@@ -91,6 +131,16 @@
   },
   {
     "store": "Irani",
+    "name": "Espumante C Freixenet 750ml Cordon Negro Brut",
+    "price": 79.9
+  },
+  {
+    "store": "Irani",
+    "name": "Cava Freixenet Carta Nevada 750ml",
+    "price": 79.9
+  },
+  {
+    "store": "Irani",
     "name": "Filezinho Sassami Lar 700g",
     "price": 15.99
   },
@@ -101,6 +151,16 @@
   },
   {
     "store": "Irani",
+    "name": "Abacaxi Havaí Unidade",
+    "price": 6.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 7.99
+  },
+  {
+    "store": "Irani",
     "name": "Amaciante Soft Plus 2L Rosa Lavanda",
     "price": 7.29
   },
@@ -108,6 +168,16 @@
     "store": "Irani",
     "name": "- 13%",
     "price": 8.39
+  },
+  {
+    "store": "Irani",
+    "name": "Batata Doce Roxa Kg",
+    "price": 2.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 15%",
+    "price": 3.49
   },
   {
     "store": "Irani",
@@ -131,8 +201,23 @@
   },
   {
     "store": "Irani",
+    "name": "Limão Kg",
+    "price": 3.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 20%",
+    "price": 4.99
+  },
+  {
+    "store": "Irani",
     "name": "Água Mineral Crystal Com Gás 1,5 L",
     "price": 2.99
+  },
+  {
+    "store": "Irani",
+    "name": "Maçã Gala Kg",
+    "price": 6.99
   },
   {
     "store": "Irani",
@@ -158,181 +243,6 @@
     "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Padre Nosso",
     "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Refresco Mid 20g Maracujá",
-    "price": 0.95
-  },
-  {
-    "store": "Irani",
-    "name": "- 10%",
-    "price": 1.05
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Ave Maria",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Mac C/Ovos Renata 500g Alfabeto Descolado",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Espaguete 9",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Pena",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Refresco Mid 20g Morango",
-    "price": 0.95
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Fanta Guaraná 2L Guaraná",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 19%",
-    "price": 8.59
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Espaguete 8",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Tintura Bio Extratus s/Amônia 135g Preto 10",
-    "price": 29.9
-  },
-  {
-    "store": "Irani",
-    "name": "- 21%",
-    "price": 37.9
-  },
-  {
-    "store": "Irani",
-    "name": "Pizza Seara 460g Calabresa",
-    "price": 18.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 5%",
-    "price": 19.98
-  },
-  {
-    "store": "Irani",
-    "name": "Refrigerante Coca-Cola Pet 600ml Original",
-    "price": 4.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 17%",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Peito de Frango Congelado Kg",
-    "price": 13.99
-  },
-  {
-    "store": "Festval",
-    "name": "Arroz Parboilizado Sabor Sul 5kg",
-    "price": 18.99
-  },
-  {
-    "store": "Festval",
-    "name": "Lasanha Copacol Sabores 600g",
-    "price": 10.9
-  },
-  {
-    "store": "Festval",
-    "name": "Pepino Geriba Em Conserva 300g",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Maionese Hellmanns 500g Pote",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Água Mineral Sferriê Sem Gás 510ml",
-    "price": 1.19
-  },
-  {
-    "store": "Festval",
-    "name": "Lava Roupas Girando Sol Líquido Fragrâncias 2l",
-    "price": 19.98
-  },
-  {
-    "store": "Festval",
-    "name": "Iogurte Grego Vigor 90g Sabores",
-    "price": 2.99
-  },
-  {
-    "store": "Festval",
-    "name": "Molho de Tomate Fugini Sachê 300g",
-    "price": 2.39
-  },
-  {
-    "store": "Festval",
-    "name": "Iogurte Frimesa Copo Sabores 165g",
-    "price": 2.89
-  },
-  {
-    "store": "Festval",
-    "name": "Requeijão Tradicional Vigor 200g",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Açúcar Cristal Alto Alegre 2kg",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Presunto Frimesa Cozido Fatiado 200g",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Coxa Com Sobrecoxa de Frango Coopavel Congelada Kg",
-    "price": 8.99
-  },
-  {
-    "store": "Festval",
-    "name": "Mortadela Seara Gourmet Fatiada 180g",
-    "price": 6.99
-  },
-  {
-    "store": "Festval",
-    "name": "Macarrão de Sêmola Galo, Pena, Parafuso ou Espaguete 500g",
-    "price": 4.49
-  },
-  {
-    "store": "Festval",
-    "name": "Leite Frimesa Zero Lactose TP 1L",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Ovos de codorna Geriba 300g",
-    "price": 19.98
-  },
-  {
-    "store": "Festval",
-    "name": "Bebida Láctea YoPRO Proteína 15g Sabores Danone 250ml",
-    "price": 7.99
   },
   {
     "store": "Festval",
@@ -376,42 +286,142 @@
   },
   {
     "store": "Festval",
-    "name": "Pêssego em Calda Mamma Bia 660g",
-    "price": 23.9
+    "name": "Peito de Frango Congelado Kg",
+    "price": 10.99
   },
   {
     "store": "Festval",
-    "name": "Chocolate Lindt Sabores Classic Barra 100G",
-    "price": 39.9
+    "name": "Ave Natalina Frimesa Temperada Congelada Kg",
+    "price": 18.99
   },
   {
     "store": "Festval",
-    "name": "Cápsulas Tres Corações Sabores 10 unidades",
-    "price": 14.9
-  },
-  {
-    "store": "Festval",
-    "name": "Cream Cheese Polenghi Tradicional ou Light 150g",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Costelinha Suína Com Pele e Com Osso Coopavel Kg",
+    "name": "Panettone Zaeli Frutas ou Chocolate 500g",
     "price": 19.9
   },
   {
     "store": "Festval",
-    "name": "Filé Sete Bovino Padrão Beef KG",
-    "price": 45.9
+    "name": "Patinho Bovino Padrão Beef Pedaço Kg",
+    "price": 47.9
   },
   {
     "store": "Festval",
-    "name": "Café Rituais 3 Corações 250g Tipos",
-    "price": 32.9
+    "name": "Queijo Mussarela Argentino Melincué Pedaço ou Fatiado Kg",
+    "price": 39.9
   },
   {
     "store": "Festval",
-    "name": "Tender Suíno Congelado Frimesa Kg",
-    "price": 29.9
+    "name": "Bacon Seara Gourmet Kg",
+    "price": 29.98
+  },
+  {
+    "store": "Festval",
+    "name": "Café Starbucks 250g",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Presunto Tenro com osso Frimesa Kg",
+    "price": 49.9
+  },
+  {
+    "store": "Festval",
+    "name": "Arroz Parboilizado Rampinelli 5Kg",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Filé de Tilápia CVale IQF 800g",
+    "price": 34.9
+  },
+  {
+    "store": "Festval",
+    "name": "Batata Palito Copacol Congelada 2kg",
+    "price": 23.9
+  },
+  {
+    "store": "Festval",
+    "name": "Feijão Carioca Pontarollo 1Kg",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Maionese Hellmanns 500g Pote",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Paleta Bovina Padrão Beef Simples Resfriada kg",
+    "price": 39.9
+  },
+  {
+    "store": "Festval",
+    "name": "Requeijão Cremoso Tradicional Président Copo 200g",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Molho de Tomate Pomarola Tradicional Sachê 300g",
+    "price": 3.49
+  },
+  {
+    "store": "Festval",
+    "name": "Manteiga Extra Frimesa Com ou Sem sal 200g",
+    "price": 10.99
+  },
+  {
+    "store": "Festval",
+    "name": "Papel Higiênico Mili Com 18 Rolos 20m Ou 30m",
+    "price": 21.9
+  },
+  {
+    "store": "Festval",
+    "name": "Presunto Frimesa Cozido Fatiado 200g",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Coxa Com Sobrecoxa de Frango Coopavel Congelada Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Salame Italiano Seara Gourmet Fatiado 100g",
+    "price": 11.99
+  },
+  {
+    "store": "Festval",
+    "name": "Água Mineral Fontana Oro Sem Gás 510ml",
+    "price": 1.19
+  },
+  {
+    "store": "Festval",
+    "name": "Energético Baly Sabores Lata 473ml",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Iogurte Batavo Pense Zero 1,15Kg",
+    "price": 16.99
+  },
+  {
+    "store": "Festval",
+    "name": "Ovos de codorna Geriba 300g",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Palmito Jandel Rodelas 300g",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Bacon Seara Fatiado 250g",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Café 3 Corações Tipos A Vácuo 500g",
+    "price": 22.9
   }
 ]
