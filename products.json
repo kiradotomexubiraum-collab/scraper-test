@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "+5 cx",
+    "name": "Clube",
     "price": 1.99
   },
   {
@@ -141,16 +141,6 @@
   },
   {
     "store": "Irani",
-    "name": "Filezinho Sassami Lar 700g",
-    "price": 15.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 6%",
-    "price": 16.99
-  },
-  {
-    "store": "Irani",
     "name": "Abacaxi Havaí Unidade",
     "price": 6.99
   },
@@ -245,84 +235,9 @@
     "price": 4.29
   },
   {
-    "store": "Festval",
-    "name": "Sparkling Argentino Aparo 750ml",
-    "price": 24.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Chileno Tinto Santa Ema Barrel Reserva 750ml",
-    "price": 44.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Argentino La Mascota Tipos 750ml",
-    "price": 44.9
-  },
-  {
-    "store": "Festval",
-    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ml",
-    "price": 44.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Francês Dufouleur Tipos 750ml",
-    "price": 49.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Chileno Balduzzi Reserva Tipos 750ML",
-    "price": 34.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
-    "price": 79.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Americano Artesa Los Carneros 750ml",
-    "price": 119.0
-  },
-  {
-    "store": "Festval",
-    "name": "Peito de Frango Congelado Kg",
-    "price": 10.99
-  },
-  {
-    "store": "Festval",
-    "name": "Ave Natalina Frimesa Temperada Congelada Kg",
-    "price": 18.99
-  },
-  {
-    "store": "Festval",
-    "name": "Panettone Zaeli Frutas ou Chocolate 500g",
-    "price": 19.9
-  },
-  {
-    "store": "Festval",
-    "name": "Patinho Bovino Padrão Beef Pedaço Kg",
-    "price": 47.9
-  },
-  {
-    "store": "Festval",
-    "name": "Queijo Mussarela Argentino Melincué Pedaço ou Fatiado Kg",
-    "price": 39.9
-  },
-  {
-    "store": "Festval",
-    "name": "Bacon Seara Gourmet Kg",
-    "price": 29.98
-  },
-  {
-    "store": "Festval",
-    "name": "Café Starbucks 250g",
-    "price": 24.9
-  },
-  {
-    "store": "Festval",
-    "name": "Presunto Tenro com osso Frimesa Kg",
-    "price": 49.9
+    "store": "Irani",
+    "name": "Chuchu Kg",
+    "price": 2.98
   },
   {
     "store": "Festval",
@@ -423,5 +338,65 @@
     "store": "Festval",
     "name": "Café 3 Corações Tipos A Vácuo 500g",
     "price": 22.9
+  },
+  {
+    "store": "Festval",
+    "name": "Melancia Inteira Kg",
+    "price": 1.99
+  },
+  {
+    "store": "Festval",
+    "name": "Mamão Formosa Kg",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Ameixa Nacional Kg",
+    "price": 12.98
+  },
+  {
+    "store": "Festval",
+    "name": "Pêssego Nacional Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Lichia Bandeja",
+    "price": 19.98
+  },
+  {
+    "store": "Festval",
+    "name": "Laranja Importada Kg",
+    "price": 8.99
+  },
+  {
+    "store": "Festval",
+    "name": "Pitaya Unidade",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Flor Orquídea Vanda Unidade",
+    "price": 99.98
+  },
+  {
+    "store": "Festval",
+    "name": "Coxinha da Asa Coopavel Resfriada Kg",
+    "price": 10.99
+  },
+  {
+    "store": "Festval",
+    "name": "Cereja KSBIG 250g",
+    "price": 7.99
+  },
+  {
+    "store": "Festval",
+    "name": "Figo Roxo Bandeja 250g",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Melão Gália KG",
+    "price": 5.99
   }
 ]
