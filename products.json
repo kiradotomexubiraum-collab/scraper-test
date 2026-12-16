@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "Clube",
+    "name": "+5 cx",
     "price": 1.99
   },
   {
@@ -141,6 +141,16 @@
   },
   {
     "store": "Irani",
+    "name": "Filezinho Sassami Lar 700g",
+    "price": 15.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 6%",
+    "price": 16.99
+  },
+  {
+    "store": "Irani",
     "name": "Abacaxi Havaí Unidade",
     "price": 6.99
   },
@@ -233,11 +243,6 @@
     "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Padre Nosso",
     "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Chuchu Kg",
-    "price": 2.98
   },
   {
     "store": "Festval",
@@ -398,5 +403,45 @@
     "store": "Festval",
     "name": "Melão Gália KG",
     "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Asti Italiana Costa Bricco 750ml",
+    "price": 59.0
+  },
+  {
+    "store": "Festval",
+    "name": "Sparkling Argentino Aparo 750ml",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Tinto Primasole Primitivo 750ml",
+    "price": 49.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Aurora Colheita Tardia Tipos 500ml",
+    "price": 18.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Francês Dufouleur Chablis 750ml",
+    "price": 159.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Argentino Gran Mascota Unanime 750ml",
+    "price": 98.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Português R de Romaneira 750ml - Branco ou Tinto",
+    "price": 49.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Elegia Primitivo di Manduria Reserva 750ml",
+    "price": 99.9
   }
 ]
