@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "Clube",
+    "name": "+5 cx",
     "price": 1.99
   },
   {
@@ -171,6 +171,16 @@
   },
   {
     "store": "Irani",
+    "name": "Queijo Ralado Gran Mestri 40g Parmesão Zero",
+    "price": 5.99
+  },
+  {
+    "store": "Irani",
+    "name": "- 8%",
+    "price": 6.49
+  },
+  {
+    "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Fidelinho 10",
     "price": 4.29
   },
@@ -223,11 +233,6 @@
     "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Pena",
     "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Refresco Mid 20g Morango",
-    "price": 0.95
   },
   {
     "store": "Festval",
