@@ -1,23 +1,13 @@
 [
   {
     "store": "Irani",
-    "name": "+5 cx",
+    "name": "Clube",
     "price": 1.99
   },
   {
     "store": "Irani",
     "name": "- 20%",
     "price": 2.49
-  },
-  {
-    "store": "Irani",
-    "name": "Uva Vitória Ks Big 500g",
-    "price": 9.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 9%",
-    "price": 10.98
   },
   {
     "store": "Irani",
@@ -73,11 +63,6 @@
     "store": "Irani",
     "name": "- 9%",
     "price": 32.9
-  },
-  {
-    "store": "Irani",
-    "name": "Uva Thompson Ks Big 500g",
-    "price": 9.98
   },
   {
     "store": "Irani",
@@ -151,16 +136,6 @@
   },
   {
     "store": "Irani",
-    "name": "Abacaxi Havaí Unidade",
-    "price": 6.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 13%",
-    "price": 7.99
-  },
-  {
-    "store": "Irani",
     "name": "Amaciante Soft Plus 2L Rosa Lavanda",
     "price": 7.29
   },
@@ -168,16 +143,6 @@
     "store": "Irani",
     "name": "- 13%",
     "price": 8.39
-  },
-  {
-    "store": "Irani",
-    "name": "Batata Doce Roxa Kg",
-    "price": 2.98
-  },
-  {
-    "store": "Irani",
-    "name": "- 15%",
-    "price": 3.49
   },
   {
     "store": "Irani",
@@ -201,23 +166,8 @@
   },
   {
     "store": "Irani",
-    "name": "Limão Kg",
-    "price": 3.99
-  },
-  {
-    "store": "Irani",
-    "name": "- 20%",
-    "price": 4.99
-  },
-  {
-    "store": "Irani",
     "name": "Água Mineral Crystal Com Gás 1,5 L",
     "price": 2.99
-  },
-  {
-    "store": "Irani",
-    "name": "Maçã Gala Kg",
-    "price": 6.99
   },
   {
     "store": "Irani",
@@ -243,6 +193,41 @@
     "store": "Irani",
     "name": "Macarrão C/Ovos Renata 500g Padre Nosso",
     "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Refresco Mid 20g Maracujá",
+    "price": 0.95
+  },
+  {
+    "store": "Irani",
+    "name": "- 10%",
+    "price": 1.05
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Ave Maria",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Mac C/Ovos Renata 500g Alfabeto Descolado",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Espaguete 9",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Macarrão C/Ovos Renata 500g Pena",
+    "price": 4.29
+  },
+  {
+    "store": "Irani",
+    "name": "Refresco Mid 20g Morango",
+    "price": 0.95
   },
   {
     "store": "Festval",
