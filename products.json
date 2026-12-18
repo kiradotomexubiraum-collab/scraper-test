@@ -1,7 +1,7 @@
 [
   {
     "store": "Irani",
-    "name": "+5 cx",
+    "name": "Clube",
     "price": 1.99
   },
   {
@@ -18,6 +18,16 @@
     "store": "Irani",
     "name": "- 8%",
     "price": 11.99
+  },
+  {
+    "store": "Irani",
+    "name": "Extrato de Tomate Elefante 300g So Tomate",
+    "price": 6.98
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 7.98
   },
   {
     "store": "Irani",
@@ -136,6 +146,26 @@
   },
   {
     "store": "Irani",
+    "name": "Amaciante Soft Plus 2L Rosa Lavanda",
+    "price": 7.29
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 8.39
+  },
+  {
+    "store": "Irani",
+    "name": "Leite Condensado Frimesa 395g Tradicional",
+    "price": 6.49
+  },
+  {
+    "store": "Irani",
+    "name": "- 13%",
+    "price": 7.49
+  },
+  {
+    "store": "Irani",
     "name": "Filé de Tilápia Cvale 800g",
     "price": 39.98
   },
@@ -158,6 +188,16 @@
     "store": "Irani",
     "name": "Água Mineral Crystal Com Gás 1,5 L",
     "price": 2.99
+  },
+  {
+    "store": "Irani",
+    "name": "Papel Higiênico Mili 20m C/12 Tripla Soft Air",
+    "price": 18.9
+  },
+  {
+    "store": "Irani",
+    "name": "- 17%",
+    "price": 22.9
   },
   {
     "store": "Irani",
@@ -210,39 +250,9 @@
     "price": 4.29
   },
   {
-    "store": "Irani",
-    "name": "Mac C/Ovos Renata 500g Alfabeto Descolado",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Espaguete 9",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Macarrão C/Ovos Renata 500g Pena",
-    "price": 4.29
-  },
-  {
-    "store": "Irani",
-    "name": "Refresco Mid 20g Morango",
-    "price": 0.95
-  },
-  {
     "store": "Festval",
     "name": "Arroz Parboilizado Rampinelli 5Kg",
     "price": 19.98
-  },
-  {
-    "store": "Festval",
-    "name": "Filé de Tilápia CVale IQF 800g",
-    "price": 34.9
-  },
-  {
-    "store": "Festval",
-    "name": "Batata Palito Copacol Congelada 2kg",
-    "price": 23.9
   },
   {
     "store": "Festval",
