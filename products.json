@@ -1,63 +1,28 @@
 [
   {
     "store": "Festval",
+    "name": "Pêssego Nacional Kg",
+    "price": 9.98
+  },
+  {
+    "store": "Festval",
+    "name": "Cerveja Heineken Lager Puro Malte Long Neck 330ml",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
     "name": "Asti Italiana Costa Bricco 750ml",
-    "price": 59.0
+    "price": 59.9
   },
   {
     "store": "Festval",
-    "name": "Sparkling Argentino Aparo 750ml",
-    "price": 24.9
+    "name": "Ave Natalina Frimesa Temperada Congelada Kg",
+    "price": 17.9
   },
   {
     "store": "Festval",
-    "name": "Vinho Italiano Tinto Primasole Primitivo 750ml",
-    "price": 49.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Aurora Colheita Tardia Tipos 500ml",
-    "price": 18.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Francês Dufouleur Chablis 750ml",
-    "price": 159.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Argentino Gran Mascota Unanime 750ml",
-    "price": 98.9
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Português R de Romaneira 750ml - Branco ou Tinto",
-    "price": 49.0
-  },
-  {
-    "store": "Festval",
-    "name": "Vinho Italiano Elegia Primitivo di Manduria Reserva 750ml",
-    "price": 99.9
-  },
-  {
-    "store": "Festval",
-    "name": "Ameixa Nacional Kg",
-    "price": 12.98
-  },
-  {
-    "store": "Festval",
-    "name": "Ave Fiesta Seara Inteira Temperada Congelada kg",
-    "price": 21.98
-  },
-  {
-    "store": "Festval",
-    "name": "Maionese Hellmanns 500g Pote",
-    "price": 8.99
-  },
-  {
-    "store": "Festval",
-    "name": "Panettone Zaeli Frutas ou Chocolate 500g",
-    "price": 19.9
+    "name": "Panettone Italiano Mamma Bia Frutas ou Chocolate Lata 750g",
+    "price": 69.9
   },
   {
     "store": "Festval",
@@ -66,17 +31,17 @@
   },
   {
     "store": "Festval",
-    "name": "Moscatel Garibaldi Floratta 750ml",
-    "price": 24.9
+    "name": "Bife Ancho Bovino Maturatta Peça A Vácuo Kg",
+    "price": 59.9
   },
   {
     "store": "Festval",
-    "name": "Presunto Tenro com osso Frimesa Kg",
-    "price": 49.9
+    "name": "Cereja KSBIG 250g",
+    "price": 7.99
   },
   {
     "store": "Festval",
-    "name": "Refrigerante Coca Cola Vidro 250ml",
-    "price": 3.49
+    "name": "Panettone Festtone Frutas 400g",
+    "price": 10.98
   }
 ]
