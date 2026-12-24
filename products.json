@@ -43,5 +43,45 @@
     "store": "Festval",
     "name": "Panettone Festtone Frutas 400g",
     "price": 10.98
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Português Quinta Da Lixa Anjos Tipos 750ml - Leve 3 Pague 2",
+    "price": 89.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Aurora Colheita Tardia Tipos 500ml",
+    "price": 19.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Francês Dufouleur Chablis 750ml",
+    "price": 159.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Chileno Valsierra Reserva Tipos 750ml",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Asio Otus 750ml - Leve 3 Pague 2 Kit Pronto",
+    "price": 119.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Chileno Santa Ema Catalina 750ml",
+    "price": 249.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Tommasi Amarone DOCG 750ml",
+    "price": 349.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
+    "price": 79.0
   }
 ]
