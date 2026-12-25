@@ -1,51 +1,6 @@
 [
   {
     "store": "Festval",
-    "name": "Pêssego Nacional Kg",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Cerveja Heineken Lager Puro Malte Long Neck 330ml",
-    "price": 5.99
-  },
-  {
-    "store": "Festval",
-    "name": "Asti Italiana Costa Bricco 750ml",
-    "price": 59.9
-  },
-  {
-    "store": "Festval",
-    "name": "Ave Natalina Frimesa Temperada Congelada Kg",
-    "price": 17.9
-  },
-  {
-    "store": "Festval",
-    "name": "Panettone Italiano Mamma Bia Sabores Lata 750 g",
-    "price": 69.9
-  },
-  {
-    "store": "Festval",
-    "name": "Uva Verde Bandeja 500g",
-    "price": 9.98
-  },
-  {
-    "store": "Festval",
-    "name": "Bife Ancho Bovino Maturatta Peça A Vácuo Kg",
-    "price": 59.9
-  },
-  {
-    "store": "Festval",
-    "name": "Cereja KSBIG 250g",
-    "price": 7.99
-  },
-  {
-    "store": "Festval",
-    "name": "Panettone Festtone Frutas 400g",
-    "price": 10.98
-  },
-  {
-    "store": "Festval",
     "name": "Vinho Português Quinta Da Lixa Anjos Tipos 750ml - Leve 3 Pague 2",
     "price": 89.9
   },
