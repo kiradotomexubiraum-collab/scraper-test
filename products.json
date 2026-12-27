@@ -38,5 +38,45 @@
     "store": "Festval",
     "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
     "price": 79.0
+  },
+  {
+    "store": "Festval",
+    "name": "Pêssego em Calda Mamma Bia 660g",
+    "price": 23.9
+  },
+  {
+    "store": "Festval",
+    "name": "Água de Coco Sococo 1L",
+    "price": 9.9
+  },
+  {
+    "store": "Festval",
+    "name": "Pão de Alho Santa Massa Sabores 400g",
+    "price": 13.99
+  },
+  {
+    "store": "Festval",
+    "name": "Chocolate Lindt Sabores Classic Barra 100G",
+    "price": 25.9
+  },
+  {
+    "store": "Festval",
+    "name": "Pepino Hemmer Agridoce Burgers 440g",
+    "price": 14.99
+  },
+  {
+    "store": "Festval",
+    "name": "Denver Steak Bovino 1953 Peça A Vácuo Kg",
+    "price": 59.9
+  },
+  {
+    "store": "Festval",
+    "name": "Filé Mignon Bovino Do Chef Kg",
+    "price": 99.9
+  },
+  {
+    "store": "Festval",
+    "name": "Cerveja Original Lata 269ML",
+    "price": 2.99
   }
 ]
