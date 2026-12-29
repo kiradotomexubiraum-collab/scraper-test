@@ -41,52 +41,92 @@
   },
   {
     "store": "Festval",
-    "name": "Alcatra Bovina Reserva Pedaço Kg",
-    "price": 65.9
+    "name": "Nectarina Importada Kg",
+    "price": 12.98
   },
   {
     "store": "Festval",
-    "name": "Filé de Peito de Frango Copacol Resfriado Kg",
+    "name": "Melão Amarelo Kg",
+    "price": 4.99
+  },
+  {
+    "store": "Festval",
+    "name": "Cerveja Sol Long Neck 330ML (Normal e 0,0% Álcool)",
+    "price": 4.59
+  },
+  {
+    "store": "Festval",
+    "name": "Cerveja Heineken Lager Puro Malte Long Neck 330ml",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Energético Monster Energy Sabores Lata 473ML",
+    "price": 8.49
+  },
+  {
+    "store": "Festval",
+    "name": "Castanha do Pará Large Mamma Bia 150g",
+    "price": 29.98
+  },
+  {
+    "store": "Festval",
+    "name": "Moscatel Aurora Branco ou Rosé 750ml",
     "price": 25.9
   },
   {
     "store": "Festval",
-    "name": "Linguiça Toscana Frimesa Kg",
-    "price": 14.99
+    "name": "Damasco Mamma Bia 200g",
+    "price": 29.98
   },
   {
     "store": "Festval",
-    "name": "Bife Ancho Reserva Peça/ Vácuo kg",
-    "price": 59.9
+    "name": "Uva Passa Preta Chilena Mamma Bia 150g",
+    "price": 8.99
   },
   {
     "store": "Festval",
-    "name": "Meio da Asa de Frango Copacol IQF 800g",
-    "price": 21.99
+    "name": "Uva Verde Bandeja 500g",
+    "price": 10.98
   },
   {
     "store": "Festval",
-    "name": "Filé Sete Bovino Padrão Beef KG",
-    "price": 45.9
+    "name": "Ovos Vermelhos Happy Eggs Caixa c/ 20 Unidades",
+    "price": 13.98
   },
   {
     "store": "Festval",
-    "name": "Costela Suína com Pele e Osso Coopavel kg",
-    "price": 21.9
+    "name": "Moscatel Garibaldi Tipos 750ml",
+    "price": 24.9
   },
   {
     "store": "Festval",
-    "name": "Lombo Coopavel Temperado Congelado KG",
-    "price": 26.9
+    "name": "Cerveja Argentina Quilmes Clássica Long Neck 340ml",
+    "price": 5.99
   },
   {
     "store": "Festval",
-    "name": "Panceta Coopavel Temperada Congelada KG",
-    "price": 26.9
+    "name": "Cereja KSBIG 250g",
+    "price": 8.99
   },
   {
     "store": "Festval",
-    "name": "Sobrepaleta Coopavel Temperada Congelada KG",
-    "price": 26.9
+    "name": "Champagne Francês Veuve Clicquot tipos 750ml",
+    "price": 399.0
+  },
+  {
+    "store": "Festval",
+    "name": "Castanha de Caju Caramelizada Mamma Bia 120g",
+    "price": 12.98
+  },
+  {
+    "store": "Festval",
+    "name": "Mix de Frutas Secas Agridoce Mamma Bia 150g",
+    "price": 29.98
+  },
+  {
+    "store": "Festval",
+    "name": "Refrigerante Coca-Cola Pet Tradicional ou Sem Açúcar 2L",
+    "price": 10.99
   }
 ]
