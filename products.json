@@ -41,92 +41,97 @@
   },
   {
     "store": "Festval",
-    "name": "Nectarina Importada Kg",
+    "name": "Óleo de Soja Soya Pet 900ml",
+    "price": 6.99
+  },
+  {
+    "store": "Festval",
+    "name": "Macarrão Com Ovos Todeschini (Pena/Parafuso/Spaghettini) 500g",
+    "price": 2.99
+  },
+  {
+    "store": "Festval",
+    "name": "Ameixa Nacional Kg",
     "price": 12.98
   },
   {
     "store": "Festval",
-    "name": "Melão Amarelo Kg",
-    "price": 4.99
+    "name": "Arroz Parboilizado Rampinelli 5Kg",
+    "price": 18.99
   },
   {
     "store": "Festval",
-    "name": "Cerveja Sol Long Neck 330ML (Normal e 0,0% Álcool)",
-    "price": 4.59
+    "name": "Cereja Importada Kg",
+    "price": 29.98
   },
   {
     "store": "Festval",
-    "name": "Cerveja Heineken Lager Puro Malte Long Neck 330ml",
+    "name": "Romã Importada Kg",
+    "price": 12.98
+  },
+  {
+    "store": "Festval",
+    "name": "Feijão Preto Pontarollo 1KG",
     "price": 5.99
   },
   {
     "store": "Festval",
-    "name": "Energético Monster Energy Sabores Lata 473ML",
-    "price": 8.49
+    "name": "Filé de Tilápia Copacol IQF 800g",
+    "price": 32.99
   },
   {
     "store": "Festval",
-    "name": "Castanha do Pará Large Mamma Bia 150g",
-    "price": 29.98
+    "name": "Queijo Mussarela Lactobom 150g",
+    "price": 6.99
   },
   {
     "store": "Festval",
-    "name": "Moscatel Aurora Branco ou Rosé 750ml",
-    "price": 25.9
+    "name": "Açúcar Alto Alegre Cristal Pacote 5kg",
+    "price": 14.99
   },
   {
     "store": "Festval",
-    "name": "Damasco Mamma Bia 200g",
-    "price": 29.98
+    "name": "Costela Suína com Pele e Osso Coopavel kg",
+    "price": 21.9
   },
   {
     "store": "Festval",
-    "name": "Uva Passa Preta Chilena Mamma Bia 150g",
-    "price": 8.99
-  },
-  {
-    "store": "Festval",
-    "name": "Uva Verde Bandeja 500g",
-    "price": 10.98
-  },
-  {
-    "store": "Festval",
-    "name": "Ovos Vermelhos Happy Eggs Caixa c/ 20 Unidades",
-    "price": 13.98
+    "name": "Bife Ancho Bovino Maturatta Peça A Vácuo Kg",
+    "price": 59.9
   },
   {
     "store": "Festval",
     "name": "Moscatel Garibaldi Tipos 750ml",
-    "price": 24.9
+    "price": 23.9
   },
   {
     "store": "Festval",
-    "name": "Cerveja Argentina Quilmes Clássica Long Neck 340ml",
+    "name": "Iogurte Pense Zero Garrafa Sabores 1.150 KG",
+    "price": 10.99
+  },
+  {
+    "store": "Festval",
+    "name": "Espumante Italiano Asio Otus Branco ou Rosé 750ML",
+    "price": 39.9
+  },
+  {
+    "store": "Festval",
+    "name": "Melão Gália KG",
     "price": 5.99
   },
   {
     "store": "Festval",
-    "name": "Cereja KSBIG 250g",
-    "price": 8.99
+    "name": "Uva Black Luvvi 400g",
+    "price": 9.98
   },
   {
     "store": "Festval",
-    "name": "Champagne Francês Veuve Clicquot tipos 750ml",
-    "price": 399.0
+    "name": "Uva Golden Luvvi 400g",
+    "price": 9.98
   },
   {
     "store": "Festval",
-    "name": "Castanha de Caju Caramelizada Mamma Bia 120g",
-    "price": 12.98
-  },
-  {
-    "store": "Festval",
-    "name": "Mix de Frutas Secas Agridoce Mamma Bia 150g",
-    "price": 29.98
-  },
-  {
-    "store": "Festval",
-    "name": "Refrigerante Coca-Cola Pet Tradicional ou Sem Açúcar 2L",
-    "price": 10.99
+    "name": "Leite Longa Vida Tipos 1L",
+    "price": 4.49
   }
 ]
