@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "store": "Festval",
+    "name": "Fraldinha Bovina Reserva Peça a Vácuo KG",
+    "price": 59.9
+  },
+  {
+    "store": "Festval",
+    "name": "Cerveja Heineken Lager Puro Malte Long Neck 330ml",
+    "price": 5.99
+  },
+  {
+    "store": "Festval",
+    "name": "Azeite de Oliva Extravirgem Mamma Bia 500ml Kit Leve 3 Pague 2",
+    "price": 99.8
+  },
+  {
+    "store": "Festval",
+    "name": "Pão de Alho Santa Massa Sabores 400g",
+    "price": 13.99
+  },
+  {
+    "store": "Festval",
+    "name": "Batata Palito Copacol Congelada 2kg",
+    "price": 22.99
+  },
+  {
+    "store": "Festval",
+    "name": "Geléia Polonesa Mamma Bia Sabores 410g",
+    "price": 16.99
+  },
+  {
+    "store": "Festval",
+    "name": "Filé Sete Bovino Padrão Beef KG",
+    "price": 45.9
+  },
+  {
+    "store": "Festval",
+    "name": "Palmito Tolete Jandel 300g",
+    "price": 17.99
+  },
+  {
+    "store": "Festval",
+    "name": "Asti Italiana Costa Bricco 750ml",
+    "price": 49.0
+  },
+  {
+    "store": "Festval",
+    "name": "Sparkling Argentino Aparo 750ml",
+    "price": 19.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Chileno Valsierra Varietal Tipos 750ml",
+    "price": 24.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Francês Dufouleur Tipos 750ml",
+    "price": 39.9
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Italiano Cielo Appassionante Tinto 750ml",
+    "price": 79.0
+  },
+  {
+    "store": "Festval",
+    "name": "Espumante Francês Dufouleur Cremant 750ml",
+    "price": 99.0
+  },
+  {
+    "store": "Festval",
+    "name": "Vinho Americano Artesa Cabernet Sauvignon 750ml",
+    "price": 99.0
+  },
+  {
+    "store": "Festval",
+    "name": "Espumante Espanhol Cava Codorníu Clássico Brut 750ml",
+    "price": 49.9
+  }
+]
